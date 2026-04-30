@@ -1,0 +1,4 @@
+FROM /run/media/dih/8CEDA5F938E73A48/AI/models/HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf
+
+PARAMETER temperature 0
+PARAMETER num_ctx 4096
